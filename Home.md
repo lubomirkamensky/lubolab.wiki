@@ -1,6 +1,6 @@
 ```mermaid
 erDiagram
-    EXEC-UNIT-REC-VALUE }o--|| EXEC-UNIT: describes
+    EXEC-UNIT-REC-VALUE }o--|| EXEC-UNIT: describes-property-of
     MEAS-ITEM ||--o{ EXEC-UNIT-REC-VALUE: specifies
     PROC-MEAS-ITEM }o--|| MEAS-ITEM: contextualizes
     PROC-ITEM ||--o{ PROC-MEAS-ITEM: defines
