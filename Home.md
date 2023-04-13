@@ -9,6 +9,8 @@ erDiagram
     SRC-SYST||..o{ EXEC-UNIT-REC-VALUE: specifies
     EXEC-UNIT-REC-VALUE-REL }o--|| EXEC-UNIT-REC-VALUE: connects
     EXEC-UNIT-REL }o--|| EXEC-UNIT: connects
+    EXEC-UNIT-EVENT-REL }o--|| EXEC-UNIT: connects
+    EVENT ||--o{ EXEC-UNIT-EVENT-REL: is-connected-to
     EXEC-UNIT-USAGE }o--|| EXEC-UNIT: specifies-how-to-use
     EXEC-UNIT-NOTIFICATION }o--|| EXEC-UNIT: documents-issue-with
     EXEC-UNIT-NOTIFICATION-LINE }|--|| EXEC-UNIT-NOTIFICATION : is-part-of
