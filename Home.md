@@ -2,6 +2,8 @@
 erDiagram
     EXEC-UNIT-REC-VALUE }o--|| EXEC-UNIT: describes-property-of
     MEAS-ITEM ||--o{ EXEC-UNIT-REC-VALUE: specifies
+    MEAS-ITEM-CRITERIA-VAL }o--|| MEAS-ITEM: defines-limits-for
+    CRITERIA ||--o{ MEAS-ITEM-CRITERIA-VAL: classifies
     PROC-MEAS-ITEM }o--|| MEAS-ITEM: contextualizes
     PROC-ITEM ||--o{ PROC-MEAS-ITEM: defines
     PROC-ITEM-REL }o--|| PROC-ITEM: connects
@@ -21,4 +23,7 @@ erDiagram
     INDIVIDUAL |o--|| PARTY: is-subtype-of
     LOCATION ||..o{ EXEC-UNIT: localizes
     LOCATION ||..o{ VENDOR: localizes
+    MEAS-ITEM ||--o{ EXEC-UNIT-MEAS-REL: is-connected-to
+    EXEC-UNIT-MEAS-REL }o--|| EXEC-UNIT: connects
+    
 ```
