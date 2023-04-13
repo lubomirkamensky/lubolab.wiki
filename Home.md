@@ -15,4 +15,6 @@ erDiagram
     PARTY ||--o{ EXEC-UNIT-PARTY-REL: is-connected-to
     VENDOR |o--|| PARTY: is-subtype-of
     INDIVIDUAL |o--|| PARTY: is-subtype-of
+    LOCATION ||--o{ EXEC-UNIT: localizes
+    LOCATION ||--o{ VENDOR: localizes
 ```
