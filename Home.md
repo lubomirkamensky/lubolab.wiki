@@ -11,6 +11,7 @@ erDiagram
     EXEC-UNIT-REL }o--|| EXEC-UNIT: connects
     EXEC-UNIT-USAGE }o--|| EXEC-UNIT: specifies-how-to-use
     EXEC-UNIT-NOTIFICATION }o--|| EXEC-UNIT: documents-issue-with
+    EXEC-UNIT-NOTIFICATION-LINE }|--|| EXEC-UNIT-NOTIFICATION : is-part-of
     EXEC-UNIT-NOTIFICATION-REL }o--|| EXEC-UNIT-NOTIFICATION: connects
     EXEC-UNIT-PARTY-REL }o--|| EXEC-UNIT: connects
     PARTY ||--o{ EXEC-UNIT-PARTY-REL: is-connected-to
