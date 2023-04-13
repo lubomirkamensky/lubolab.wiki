@@ -9,4 +9,10 @@ erDiagram
     SRC-SYST||--o{ EXEC-UNIT-REC-VALUE: specifies
     EXEC-UNIT-REC-VALUE-REL }o--|| EXEC-UNIT-REC-VALUE: connects
     EXEC-UNIT-REL }o--|| EXEC-UNIT: connects
+    EXEC-UNIT-USAGE }o--|| EXEC-UNIT: specifies-how-to-use
+    EXEC-UNIT-NOTIFICATION }o--|| EXEC-UNIT: documents-issue-with
+    EXEC-UNIT-PARTY-REL }o--|| EXEC-UNIT: connects
+    PARTY ||--o{ EXEC-UNIT-PARTY-REL: is-connected-to
+    VENDOR |o--|| PARTY: is-subtype-of
+    INDIVIDUAL |o--|| PARTY: is-subtype-of
 ```
