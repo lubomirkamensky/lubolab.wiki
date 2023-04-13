@@ -25,10 +25,13 @@ erDiagram
     LOCATION ||..o{ VENDOR: localizes
     MEAS-ITEM ||--o{ EXEC-UNIT-MEAS-REL: is-connected-to
     EXEC-UNIT-MEAS-REL }o--|| EXEC-UNIT: connects
-    EXEC-UNIT ||--o| BATCH: is-supertype-of
-    EXEC-UNIT ||--o| SAMPLE: is-supertype-of
-    EXEC-UNIT ||--o| EXPERIMENT: is-supertype-of
     EXEC-UNIT ||--o| CAMPAIGN: is-supertype-of
+    EXEC-UNIT ||--o| EXPERIMENT: is-supertype-of
+    EXEC-UNIT ||--o| SAMPLE: is-supertype-of
+    EXEC-UNIT ||--o| BATCH: is-supertype-of
     EXEC-UNIT ||--o| PROD-LOT: is-supertype-of
-    
+    PRODUCT ||..o{ PROD-LOT: is-instanced-by
+    PRODUCT }o--|| PRODUCT-GROUP: is-classified-by
+    PRODUCT-GROUP }o--|| PRODUCT-GROUP-TYPE: is-classified-by
+    VENDOR ||..o{ PRODUCT: is-providing
 ```
