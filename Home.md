@@ -5,8 +5,8 @@ erDiagram
     PROC-MEAS-ITEM }o--|| MEAS-ITEM: contextualizes
     PROC-ITEM ||--o{ PROC-MEAS-ITEM: defines
     PROC-ITEM-REL }o--|| PROC-ITEM: connects
-    UOM ||--o{ EXEC-UNIT-REC-VALUE: specifies
-    SRC-SYST||--o{ EXEC-UNIT-REC-VALUE: specifies
+    UOM ||..o{ EXEC-UNIT-REC-VALUE: specifies
+    SRC-SYST||..o{ EXEC-UNIT-REC-VALUE: specifies
     EXEC-UNIT-REC-VALUE-REL }o--|| EXEC-UNIT-REC-VALUE: connects
     EXEC-UNIT-REL }o--|| EXEC-UNIT: connects
     EXEC-UNIT-USAGE }o--|| EXEC-UNIT: specifies-how-to-use
@@ -15,6 +15,6 @@ erDiagram
     PARTY ||--o{ EXEC-UNIT-PARTY-REL: is-connected-to
     VENDOR |o--|| PARTY: is-subtype-of
     INDIVIDUAL |o--|| PARTY: is-subtype-of
-    LOCATION ||--o{ EXEC-UNIT: localizes
-    LOCATION ||--o{ VENDOR: localizes
+    LOCATION ||..o{ EXEC-UNIT: localizes
+    LOCATION ||..o{ VENDOR: localizes
 ```
