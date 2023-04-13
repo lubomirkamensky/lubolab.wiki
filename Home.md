@@ -5,4 +5,7 @@ erDiagram
     PROC-MEAS-ITEM }o--|| MEAS-ITEM: contextualizes
     PROC-ITEM ||--o{ PROC-MEAS-ITEM: defines
     PROC-ITEM-REL }o--|| PROC-ITEM: connects
+    UOM ||--o{ EXEC-UNIT-REC-VALUE: specifies
+    SRC-SYST||--o{ EXEC-UNIT-REC-VALUE: specifies
+    EXEC-UNIT-REC-VALUE-REL }o--|| EXEC-UNIT-REC-VALUE: connects
 ```
