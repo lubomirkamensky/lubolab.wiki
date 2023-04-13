@@ -8,4 +8,5 @@ erDiagram
     UOM ||--o{ EXEC-UNIT-REC-VALUE: specifies
     SRC-SYST||--o{ EXEC-UNIT-REC-VALUE: specifies
     EXEC-UNIT-REC-VALUE-REL }o--|| EXEC-UNIT-REC-VALUE: connects
+    EXEC-UNIT-REL }o--|| EXEC-UNIT: connects
 ```
